@@ -1,0 +1,6 @@
+Filesystem Inodes IUsed IFree IUse% Mounted on
+/dev/xvda1 1000000 990000 10000 99% /
+/dev/xvdf 6553600 1000 6552600 1% /data
+tmpfs 500000 1 499999 1% /dev/shm
+/dev/xvdg 3276800 100000 3176800 4% /var/log
+overlay 0 0 0 - /var/lib/docker/overlay

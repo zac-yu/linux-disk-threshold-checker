@@ -1,0 +1,5 @@
+Filesystem Size Used Avail Use% Mounted on
+/dev/xvda1 20G 17G 3G 85% /
+/dev/xvdf 100G 40G 60G 40% /data
+tmpfs 2G 0 2G 0% /dev/shm
+/dev/xvdg 50G 48G 2G 96% /var/log
